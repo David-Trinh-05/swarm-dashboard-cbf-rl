@@ -11,7 +11,7 @@ state from the two simulated vehicles and retains the front lidar integration.
 Build the matching PX4 x500 airframe, then check the stack without starting it:
 
 ```bash
-cd /home/sup/swarm_dashboard
+# Run from the repository root.
 ./run_all.sh --check
 ```
 

@@ -126,14 +126,12 @@ python3 -m py_compile range_physical_diagnostics.py m52_adapter.py \
   test_range_physical_diagnostics.py
 Result: PASS
 
-PYTHONPATH=/home/sup/swarm_dashboard/.venv/lib/python3.12/site-packages \
-  python3 -m pytest -q test_range_physical_diagnostics.py \
+  .venv/bin/python -m pytest -q test_range_physical_diagnostics.py \
   test_metric_target_fusion.py test_follow_workflow.py \
   test_camera_pipeline_resolution.py
 Result: 59 passed
 
-PYTHONPATH=/home/sup/swarm_dashboard/.venv/lib/python3.12/site-packages \
-  python3 -m pytest -q test_*.py
+  .venv/bin/python -m pytest -q test_*.py
 Result: 303 passed, 1 known PytestReturnNotNoneWarning
 
 ./run_all.sh --check

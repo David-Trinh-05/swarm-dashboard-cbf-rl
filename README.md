@@ -50,6 +50,8 @@ PYTHON=.venv/bin/python bash scripts/test-core.sh
 
 These checks run without PX4, Gazebo, ROS 2, an MQTT broker, or research datasets.
 
+Run reproduction commands from the repository root. For the ROS telemetry workspace, set `SWARM_ROS_SETUP` to its `install/setup.bash` when it is outside `$HOME/ws_px4`.
+
 ## Run the SITL smoke test
 
 With a stock PX4 SITL build and the ROS telemetry workspace available, run `./run_all.sh --smoke`. It starts two stock X500 instances headless, verifies live telemetry, writes `smoke.json`, and cleans up the processes it started. The ROS workspace supplies the external `swarm_telemetry` package. [Prerequisites and exact command](docs/benchmarks/sitl/README.md)
