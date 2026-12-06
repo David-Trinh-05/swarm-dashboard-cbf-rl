@@ -719,9 +719,9 @@ def run_audit(workspace: Path, output_dir: Path) -> dict[str, Any]:
             workspace / "docs/RANGE_V2_PHYSICAL_ROOT_CAUSE_AUDIT.md"
         ),
         "commands": [
-            "python3 range_v2_physical_audit.py --workspace /home/sup/swarm_dashboard",
+            "python3 range_v2_physical_audit.py --workspace .",
             "python3 -m pytest -q test_range_v2_physical_audit.py",
-            "PYTHONPATH=/home/sup/swarm_dashboard/.venv/lib/python3.12/site-packages python3 -m pytest -q test_*.py",
+            ".venv/bin/python -m pytest -q test_*.py",
             "./run_all.sh --check",
         ],
         "test_results": {

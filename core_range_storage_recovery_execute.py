@@ -30,7 +30,7 @@ import subprocess
 import time
 from pathlib import Path
 
-WORKSPACE = Path("/home/sup/swarm_dashboard")
+WORKSPACE = Path(__file__).resolve().parent
 ARTIFACTS = WORKSPACE / "artifacts"
 ARCHIVE_ROOT = Path("/mnt/px4ssd/swarm_dashboard_archive")
 OUT = WORKSPACE / "artifacts/storage_recovery"
@@ -205,7 +205,7 @@ def run_action(dirname: str) -> dict:
         finished_utc=time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
         px4ssd_free_before_bytes=pre_free,
         px4ssd_free_after_bytes=free_bytes("/mnt/px4ssd"),
-        home_free_after_bytes=free_bytes("/home/sup"),
+        home_free_after_bytes=free_bytes(str(Path.home())),
     )
     return result
 
@@ -253,7 +253,7 @@ def main() -> None:
             break
 
     print("\n=== FINAL DISK STATE ===")
-    print("home free:", free_bytes("/home/sup"))
+    print("home free:", free_bytes(str(Path.home())))
     print("px4ssd free:", free_bytes("/mnt/px4ssd"))
 
 

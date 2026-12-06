@@ -2,7 +2,7 @@
 
 **Trạng thái:** tài liệu thiết kế và kế hoạch triển khai, chưa sửa source/config
 **Ngày:** 2026-08-15
-**Repository:** /home/sup/swarm_dashboard
+**Repository:** repository root
 **Mục tiêu:** hai UAV x500 nhận mission path từ dashboard, tự giảm tốc ở góc cua, né nhau an toàn và quay lại bám sát quỹ đạo; tốc độ cruise mục tiêu tối đa 25 m/s.
 
 ## 1. Giả định và quyết định thiết kế

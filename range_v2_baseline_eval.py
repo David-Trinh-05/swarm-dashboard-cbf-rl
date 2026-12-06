@@ -1111,9 +1111,9 @@ def evaluate_raw_baseline(
             "evaluator_source": evaluator_path.name,
             "evaluator_source_sha256": file_sha256(evaluator_path),
             "commands": {
-                "evaluation": "PYTHONPATH=/home/sup/swarm_dashboard/.venv/lib/python3.12/site-packages python3 range_v2_baseline_eval.py",
-                "focused_tests": "PYTHONPATH=/home/sup/swarm_dashboard/.venv/lib/python3.12/site-packages python3 -m pytest -q test_range_v2_baseline_eval.py",
-                "repository_tests": "PYTHONPATH=/home/sup/swarm_dashboard/.venv/lib/python3.12/site-packages python3 -m pytest -q test_*.py",
+                "evaluation": ".venv/bin/python range_v2_baseline_eval.py",
+                "focused_tests": ".venv/bin/python -m pytest -q test_range_v2_baseline_eval.py",
+                "repository_tests": ".venv/bin/python -m pytest -q test_*.py",
                 "runtime_configuration_check": "./run_all.sh --check",
             },
             "counts": {
