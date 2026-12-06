@@ -12,7 +12,7 @@ Bộ đánh giá chạy năm kịch bản trên mô hình point-mass với bộ 
 
 ## Tái lập từ bản clone
 
-Chạy từ thư mục gốc với Python 3.12. Hai lệnh đầu đánh giá v1 và v2 trả exit code 1 theo verdict FAIL. Lệnh mission trả 0. Workflow **Offline checks** cho phép bật tùy chọn benchmark khi chạy thủ công để tạo và tải ba JSON.
+Chạy từ thư mục gốc với Python 3.12. Hai lệnh đầu đánh giá v1 và v2 trả exit code 1 theo verdict FAIL. Lệnh mission trả 0. Workflow **Offline checks** chạy benchmark này ở mỗi push và pull request, so ba JSON với bản đã commit và tải chúng lên artifact `cbf-rl-offline-reports`.
 
 ```bash
 python3.12 -m venv .venv
