@@ -1096,7 +1096,7 @@ def finalize_blocked(workspace: Path, output: Path) -> dict[str, Any]:
         "candidate_model_manifest_sha256": sha256_file(output / "candidate_model_manifest.json"),
         "dynamic_session_manifest_sha256": sha256_file(output / "dynamic_session_manifest.json"),
         "evaluator_source_sha256": sha256_file(workspace / "core_range_direct_dynamic_replay.py"),
-        "exact_command": ".venv/bin/python core_range_direct_dynamic_replay.py finalize-blocked --workspace /home/sup/swarm_dashboard --output artifacts/core_range_3_12m/direct_dynamic_replay",
+        "exact_command": ".venv/bin/python core_range_direct_dynamic_replay.py finalize-blocked --workspace . --output artifacts/core_range_3_12m/direct_dynamic_replay",
         "artifacts": {str(path.relative_to(output)): sha256_file(path) for path in sorted(artifacts)},
     }
     _write_json(output / "dynamic_replay_manifest.json", manifest)

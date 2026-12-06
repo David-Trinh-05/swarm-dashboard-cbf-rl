@@ -1177,8 +1177,8 @@ def run(workspace: Path, output: Path) -> dict[str, Any]:
         "evaluator_source_sha256": sha256_file(workspace / "core_range_xgboost_benchmark.py"),
         "versions": {"python": os.sys.version.split()[0], "numpy": np.__version__, "xgboost": xgb.__version__},
         "exact_commands": [
-            ".venv/bin/python core_range_xgboost_benchmark.py prepare --workspace /home/sup/swarm_dashboard --output artifacts/core_range_3_12m/xgboost_benchmark",
-            ".venv/bin/python core_range_xgboost_benchmark.py run --workspace /home/sup/swarm_dashboard --output artifacts/core_range_3_12m/xgboost_benchmark",
+            ".venv/bin/python core_range_xgboost_benchmark.py prepare --workspace . --output artifacts/core_range_3_12m/xgboost_benchmark",
+            ".venv/bin/python core_range_xgboost_benchmark.py run --workspace . --output artifacts/core_range_3_12m/xgboost_benchmark",
         ],
         "counts": {"groups": 27, "frames": len(rows), "folds": 3, "bins": 9},
         "artifacts": {str(path.relative_to(output)): sha256_file(path) for path in sorted(output_files)},

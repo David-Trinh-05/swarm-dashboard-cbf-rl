@@ -129,12 +129,10 @@ promotion coverage. Those fields remain `unknown`; no value was inferred.
 #### Tests run
 
 ```text
-PYTHONPATH=/home/sup/swarm_dashboard/.venv/lib/python3.12/site-packages \
-  python3 -m pytest -q test_range_v2_labels.py test_range_v2_dataset_audit.py
+  .venv/bin/python -m pytest -q test_range_v2_labels.py test_range_v2_dataset_audit.py
 Result: 23 passed
 
-PYTHONPATH=/home/sup/swarm_dashboard/.venv/lib/python3.12/site-packages \
-  python3 -m pytest -q test_*.py
+  .venv/bin/python -m pytest -q test_*.py
 Result: 257 passed, 1 known PytestReturnNotNoneWarning
 
 ./run_all.sh --check
@@ -297,12 +295,10 @@ jumps are `UNKNOWN`. Static data was not used to infer any of them.
 #### Tests and checks
 
 ```text
-PYTHONPATH=/home/sup/swarm_dashboard/.venv/lib/python3.12/site-packages \
-  python3 -m pytest -q test_range_v2_baseline_eval.py
+  .venv/bin/python -m pytest -q test_range_v2_baseline_eval.py
 Result: 23 passed
 
-PYTHONPATH=/home/sup/swarm_dashboard/.venv/lib/python3.12/site-packages \
-  python3 -m pytest -q test_*.py
+  .venv/bin/python -m pytest -q test_*.py
 Result: 280 passed, 1 known PytestReturnNotNoneWarning
 
 ./run_all.sh --check
@@ -421,8 +417,7 @@ calibration, MiDaS, temporal filter, runtime, controller or PX4 source changed.
 python3 -m pytest -q test_range_v2_physical_audit.py
 Result: 14 passed
 
-PYTHONPATH=/home/sup/swarm_dashboard/.venv/lib/python3.12/site-packages \
-  python3 -m pytest -q test_*.py
+  .venv/bin/python -m pytest -q test_*.py
 Result: 294 passed, 1 known PytestReturnNotNoneWarning
 
 ./run_all.sh --check
@@ -547,8 +542,7 @@ Result: PASS
 Focused instrumentation/fusion/workflow/resolution tests
 Result: 59 passed
 
-PYTHONPATH=/home/sup/swarm_dashboard/.venv/lib/python3.12/site-packages \
-  python3 -m pytest -q test_*.py
+  .venv/bin/python -m pytest -q test_*.py
 Result: 303 passed, 1 known PytestReturnNotNoneWarning
 
 ./run_all.sh --check

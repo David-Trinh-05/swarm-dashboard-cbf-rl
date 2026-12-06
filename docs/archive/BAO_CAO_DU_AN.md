@@ -255,7 +255,7 @@ Sau đó chạy lại backend.
 Mở terminal thứ nhất:
 
 ```bash
-cd /home/sup/swarm_dashboard
+# Run from the repository root.
 source .venv/bin/activate
 python -m uvicorn main:app --host 127.0.0.1 --port 8000
 ```
@@ -265,7 +265,7 @@ python -m uvicorn main:app --host 127.0.0.1 --port 8000
 Mở terminal thứ hai:
 
 ```bash
-cd /home/sup/swarm_dashboard
+# Run from the repository root.
 source .venv/bin/activate
 python3 mavlink_manual_bridge.py
 ```

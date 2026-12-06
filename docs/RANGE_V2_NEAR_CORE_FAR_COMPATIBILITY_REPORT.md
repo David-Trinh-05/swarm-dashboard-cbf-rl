@@ -440,8 +440,7 @@ docs/RANGE_V2_FROZEN_SPEC.md
 Tests/checks run:
 
 ```text
-PYTHONPATH=/home/sup/swarm_dashboard/.venv/lib/python3.12/site-packages \
-  python3 -m pytest -q test_*.py
+  .venv/bin/python -m pytest -q test_*.py
 Result: 234 passed, 1 known PytestReturnNotNoneWarning
 
 ./run_all.sh --check

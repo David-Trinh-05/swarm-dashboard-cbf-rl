@@ -7,7 +7,7 @@ Các thay đổi được thực hiện nhằm giải quyết bốn yêu cầu c
 1. Loại bỏ hai khung camera riêng trong từng tab UAV.
 2. Thêm một nút `TRACKING` dùng chung bên ngoài các tab UAV.
 3. Tích hợp trực tiếp mã tracking từ package:
-   `/home/sup/ws_px4/src/lfc_gimbal_gazebo`.
+   `$HOME/ws_px4/src/lfc_gimbal_gazebo`.
 4. Lấy ảnh trực tiếp từ Gazebo Transport, sửa lỗi telemetry UAV-01 và tối ưu
    luồng tracking trên web lên khoảng 30 FPS thực tế.
 
@@ -389,7 +389,7 @@ tracking.source_fps >= 30
 ### Package tracking
 
 ```text
-SWARM_TRACKING_PACKAGE_ROOT=/home/sup/ws_px4/src/lfc_gimbal_gazebo
+SWARM_TRACKING_PACKAGE_ROOT=$HOME/ws_px4/src/lfc_gimbal_gazebo
 ```
 
 ### Backend
@@ -476,7 +476,7 @@ python3 -m html.parser static/index.html
 Dashboard đã tích hợp trực tiếp `GimbalService` từ:
 
 ```text
-/home/sup/ws_px4/src/lfc_gimbal_gazebo/lfc_gimbal_gazebo/services/gimbal_service.py
+$HOME/ws_px4/src/lfc_gimbal_gazebo/lfc_gimbal_gazebo/services/gimbal_service.py
 ```
 
 Controller gốc của package gồm:
@@ -596,7 +596,7 @@ Sau test, tracking đã được stop và HOME đưa roll/pitch/yaw về `0°`.
 Ngày 18/07/2026, package nguồn đã được đọc và tích hợp lại từ:
 
 ```text
-/home/sup/ws_px4/src/lfc_gimbal_gazebo
+$HOME/ws_px4/src/lfc_gimbal_gazebo
 ```
 
 Tên thư mục cũ có một dấu cách ở cuối (`lfc_gimbal_gazebo `), khiến Python và
@@ -702,8 +702,8 @@ không cần model này.
 
 ### Đường dẫn được đổi theo máy hiện tại
 
-- Package: `/home/sup/ws_px4/src/lfc_gimbal_gazebo`
-- GCU Python: `/home/sup/Downloads/gimbal-server-main`
+- Package: `$HOME/ws_px4/src/lfc_gimbal_gazebo`
+- GCU Python: `<gimbal-server-dir>`
 - Dashboard camera URL: `http://127.0.0.1:8000/api/camera/UAV-01/stream`
 - Gazebo camera topic vẫn là
   `/world/default/model/x500_custom_0/link/camera_link/sensor/camera/image`.
@@ -876,7 +876,7 @@ systemctl --user status swarm-mavlink-manual.service
 Service dùng `Restart=on-failure` và chạy:
 
 ```text
-/usr/bin/python3 /home/sup/swarm_dashboard/mavlink_manual_bridge.py
+/usr/bin/python3 ./mavlink_manual_bridge.py
 ```
 
 ### Kiểm thử đã chạy

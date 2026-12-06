@@ -7,7 +7,7 @@ Date: 2026-07-29
 The default `SWARM_TRACKING_BACKEND=hybrid` path now combines KCF's fast
 per-frame correlation with robustness mechanisms from:
 
-`/home/sup/ws_px4/src/lfc_gimbal_gazebo`
+`$HOME/ws_px4/src/lfc_gimbal_gazebo`
 
 Specifically:
 

@@ -6,7 +6,7 @@
 STORAGE_RECOVERY_PARTIAL_NEEDS_USER_APPROVAL
 ```
 
-Read-only inventory of `/home/sup` (13.54GB free vs. this task's own
+Read-only inventory of `$HOME` (13.54GB free vs. this task's own
 20GB minimum / 22GB priority target) found **zero** existing
 archive-plus-duplicate-extraction pairs anywhere in the repository —
 every reclaimable item requires creating a new archive first. Per this
@@ -61,7 +61,7 @@ enumerated in `protected_paths.json` and excluded from consideration.
 
 **Executed automatically (LOW risk)**: deleted all `__pycache__`
 directories (1604, repo + `.venv`) and `.pytest_cache/` — pure, fully
-regenerable build caches, ~349MB freed. `/home/sup` free space: 13.54GB →
+regenerable build caches, ~349MB freed. `$HOME` free space: 13.54GB →
 13.83GB.
 
 **Not executed — held for approval (MEDIUM risk)**: the ~23GB PX4 log

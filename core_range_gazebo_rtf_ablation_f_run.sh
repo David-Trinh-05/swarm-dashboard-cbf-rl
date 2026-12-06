@@ -115,7 +115,7 @@ bash -c '
   set -euo pipefail; set +u; source "$1"; set -u
   export ROS_LOCALHOST_ONLY=1
   exec ros2 launch swarm_telemetry two_uav_nodes.launch.py
-' _ "/home/sup/ws_px4/install/setup.bash" >"${output_root}/ros_telemetry.log" 2>&1 &
+' _ "${SWARM_ROS_SETUP:-$HOME/ws_px4/install/setup.bash}" >"${output_root}/ros_telemetry.log" 2>&1 &
 ros_pid=$!
 sleep 2
 
