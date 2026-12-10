@@ -10,6 +10,10 @@ A robotics dashboard for two simulated PX4 vehicles. It brings live telemetry, m
 
 *Live dashboard captured during the stock X500 telemetry smoke test.*
 
+![Left: mission_v1 steers around the other drone and both reach their goals at 19.5 s. Right: the goal-only baseline flies straight at the other drone, the CBF filter holds both drones about 4.4 m apart, and neither reaches its goal within 40 s.](docs/assets/cbf-crossing.gif)
+
+*The CBF safety filter in the point-mass benchmark (`perpendicular_crossing`, 4× speed). With the learned avoidance term, the filter only adjusts commands and both drones reach their goals at 19.5 s. Without it, the filter has to stop the drones and they never arrive. Rendered from a rerun of the benchmark by [`scripts/render_cbf_demo.py`](scripts/render_cbf_demo.py), which checks the run against the published JSON. No PX4 dynamics.*
+
 ## Verified results
 
 | Check | Result | Evidence |
